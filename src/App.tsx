@@ -12,6 +12,7 @@ import {
 import { DealVisual } from './components/DealVisual';
 import { DealModal } from './components/DealModal';
 import { ShortlistDrawer } from './components/ShortlistDrawer';
+import { StudioEngines } from './components/StudioEngines';
 
 type CategoryFilter = 'all' | DealCategory | 'packs-bundles';
 type SortMode = 'featured' | 'discount-desc' | 'name-asc';
@@ -165,16 +166,16 @@ export default function App() {
               Bundles & Packs
             </a>
             <a
+              href="#studio-engines"
+              className="hover:text-[#141416] hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
+            >
+              Pop & Funk Lab
+            </a>
+            <a
               href="#unified-suite"
               className="hover:text-[#141416] hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
             >
               Unified Suite
-            </a>
-            <a
-              href="#coverage"
-              className="hover:text-[#141416] hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
-            >
-              Guarantee
             </a>
           </nav>
 
@@ -501,6 +502,8 @@ export default function App() {
             )}
           </div>
         </section>
+
+        <StudioEngines shortlistIds={shortlistIds} onToggleShortlist={toggleShortlist} />
 
         {/* Section 3: Unified Studio Suite Builder, Bundle Overlap Matrix & 60-Day Guarantee */}
         <section
