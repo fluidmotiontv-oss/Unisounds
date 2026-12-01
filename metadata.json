@@ -1,0 +1,6 @@
+{
+  "name": "Unison Cyber Monday Studio Guide",
+  "description": "Interactive catalog, goal matcher, and bundle comparison guide for the 10 exclusive Unison Cyber Monday music production deals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
